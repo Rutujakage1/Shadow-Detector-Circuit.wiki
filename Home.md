@@ -6,8 +6,8 @@
 
 ### The Team Members and their details are:
 
-### | S.No | Name | Roll No.|
-### | --- | --- |-----------|
-### | 1| Ruthika Hosmani |172|
-### | 2 | Rutuja Kage |173|
-### |3|Sakshi Chougule|180|
+###   | S.No | Name | Roll No.|
+###   | --- | --- |-----------|
+###   | 1| Ruthika Hosmani |172|
+###   | 2 | Rutuja Kage |173|
+###   |3|Sakshi Chougule|180|
