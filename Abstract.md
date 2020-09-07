@@ -1,5 +1,0 @@
-## Introduction
-The shadow detector circuit operates using two LDRs and effectively detects the difference between the light levels and triggers a loud audible warning as well as a visual warning.
-### Working
-In normal lighting conditions (i.e, when there is no shadow), the two LDRs receive the same amount of light, and the output of the operational amplifier has a low voltage level. When one photoresistor (on this case: R1) receives less light than the other, voltage at the inverting input of operational amplifier, goes lower than the non-inverting input.When this happens, the voltage at the output of the operational amplifier goes high. Then the output voltage of the operational amplifier enable the transistor Q1 (it goes into saturation) to turn the LED on and activates the relay. LED gives a visual warning and relay activates the audible warning.
-LDRs should be placed with a separation of no more than 3 cm between them for an optimal response and to avoid incorrect triggering. A semiconductor diode (D2) in parallel with the relay is included in the circuit to protect the transistor Q1.
