@@ -2,7 +2,7 @@
 
 ### Branch:Electronics and Communication Engineering
 
-The Team Members and their Details are:
+The Team Members and their details are:
 
 | S.No | Name | Roll No.|
 | --- | --- |-----------|
