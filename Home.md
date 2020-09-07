@@ -1,7 +1,8 @@
   ##  Welcome to the Project: Shadow Detector Circuit
 
   ### Branch: Electronics and Communication Engineering
-![image](https://user-images.githubusercontent.com/69888083/92363837-c0393700-f10f-11ea-811d-9832a2102537.png)
+![image](https://user-images.githubusercontent.com/69888083/92365913-1ad39280-f112-11ea-8525-617fbc5670e8.png)
+
 
 The Team Members and their details are:
 
