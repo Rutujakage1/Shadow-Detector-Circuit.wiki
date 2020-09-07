@@ -1,6 +1,6 @@
-  ##  Welcome to the Project: Shadow Detector Circuit
+  #  Welcome to the Project: Shadow Detector Circuit
 
-  ### Branch: Electronics and Communication Engineering
+  ## Branch: Electronics and Communication Engineering
 ![image](https://user-images.githubusercontent.com/69888083/92365913-1ad39280-f112-11ea-8525-617fbc5670e8.png)
 
 
