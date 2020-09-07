@@ -1,4 +1,4 @@
-# Welcome to the Project: Shadow-Detector-Circuit
+# Welcome to the Project: Shadow Detector Circuit
 
 ### Branch:Electronics and Communication Engineering
 
